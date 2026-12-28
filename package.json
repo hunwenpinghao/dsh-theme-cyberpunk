@@ -1,0 +1,49 @@
+{
+  "name": "dsh-theme-cyberpunk",
+  "version": "1.0.0",
+  "description": "DSH // NEON GRID — a cyberpunk skin for the DeepSeek Harness Web GUI, loaded as a web-profile plugin.",
+  "type": "module",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "cyberpunk.css",
+    "cyberpunk.js",
+    "favicon.svg",
+    "fonts",
+    "README.md",
+    "LICENSE",
+    "FONT-LICENSES.md"
+  ],
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "theme",
+    "cyberpunk",
+    "client-ui"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "inject": [],
+      "platform": "web"
+    }
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/hunwenpinghao/dsh-theme-cyberpunk.git"
+  },
+  "homepage": "https://github.com/hunwenpinghao/dsh-theme-cyberpunk#readme"
+}
