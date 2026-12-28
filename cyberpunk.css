@@ -890,7 +890,11 @@ html.cyber-mode .uV2eYG_card {
   border: 1px solid rgba(0, 240, 255, .34) !important;
   background:
     linear-gradient(180deg, rgba(5, 11, 22, .96), rgba(3, 6, 14, .94)) !important;
-  clip-path: polygon(15px 0, 100% 0, 100% calc(100% - 15px), calc(100% - 15px) 100%, 0 100%, 0 15px);
+  /* No clip-path here: the slash-command / model menu is absolutely positioned
+     above the composer card (bottom: 100% + 4px) inside .overlayAnchor, so a
+     clip-path on the card would cut the whole popup out of view. */
+  clip-path: none !important;
+  overflow: visible !important;
   box-shadow:
     0 0 0 1px rgba(255, 43, 214, .06),
     0 0 28px rgba(0, 240, 255, .12),

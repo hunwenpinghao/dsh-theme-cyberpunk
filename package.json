@@ -1,6 +1,6 @@
 {
   "name": "dsh-theme-cyberpunk",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "DSH // NEON GRID — a cyberpunk skin for the DeepSeek Harness Web GUI, loaded as a web-profile plugin.",
   "type": "module",
   "main": "index.js",
