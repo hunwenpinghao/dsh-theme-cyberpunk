@@ -1,5 +1,7 @@
 # DSH // NEON GRID
 
+[![Listed on dsh-plugin.org](https://dsh-plugin.org/badges/listed.svg)](https://dsh-plugin.org/plugins/hunwenpinghao/dsh-theme-cyberpunk)
+
 为 DeepSeek Harness Web GUI 打造的赛博朋克全套皮肤：霓虹 HUD 外壳、扫描线/网格氛围、Orbitron / Rajdhani / Share Tech Mono 字体、指令台式输入框、洋红用户消息与青色助手轨道，以及插件页、设置页、调度器、轨迹回放与弹窗的定制样式。
 
 本项目授权 [DSH Plugin](https://dsh-plugin.org/) 收录本仓库，并在该站展示插件信息。
