@@ -1669,8 +1669,9 @@ html.cyber-mode ._toast_l6cvn_6 {
    PLUGIN / TASK PAGES — module bay
    ========================================================================== */
 html.cyber-mode .X_2TxG_page {
-  max-width: 1080px !important;
-  margin: 0 auto;
+  width: 100% !important;
+  max-width: none !important;
+  margin: 0 !important;
   padding-top: 16px !important;
 }
 html.cyber-mode .X_2TxG_pageHead { border-bottom: 1px dashed rgba(0, 240, 255, .14); padding-bottom: 14px; }
